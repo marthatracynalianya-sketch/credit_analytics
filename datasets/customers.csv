@@ -1,0 +1,41 @@
+MemberID,FirstName,LastName,EmploymentStatus,Occupation,MemNo,DepositAmount,DateOfDeposit,Gender,Age
+1,Elara,Whitmore,Employed,Teacher,M001,12000,12/1/2025,Female,32
+2,Darian,Holt,Unemployed,Unemployed,M002,5000,20/01/2025,Male,24
+3,Selene,Carter,Student,Student,M003,3000,10/2/2025,Female,21
+4,Orion,Blake,Self-employed,Mechanic,M004,10000,22/02/2025,Male,36
+5,Amara,Collins,Employed,Nurse,M005,15000,5/3/2025,Female,29
+6,Jasper,Reid,Employed,Engineer,M006,9000,15/03/2025,Male,41
+7,Livia,Bennett,Unemployed,Unemployed,M007,4000,29/03/2025,Female,27
+8,Rowan,Hayes,Employed,Accountant,M008,11000,3/4/2025,Male,39
+9,Zaria,Mitchell,Self-employed,Fashion Designer,M009,7500,16/04/2025,Female,35
+10,Kellan,Brooks,Student,Student,M010,2500,28/04/2025,Male,19
+11,Ariana,Foster,Employed,Teacher,M011,13500,7/5/2025,Female,33
+12,Tobias,Grant,Self-employed,Electrician,M012,9500,12/5/2025,Male,38
+13,Neriah,Coleman,Employed,Doctor,M013,18000,1/6/2025,Female,44
+14,Lucian,Ward,Unemployed,Unemployed,M014,4500,13/06/2025,Male,26
+15,Saphira,Hayes,Student,Student,M015,3200,21/06/2025,Female,22
+16,Caleb,Turner,Employed,Banker,M016,14000,4/7/2025,Male,37
+17,Alina,Brooks,Self-employed,Beautician,M017,6700,15/07/2025,Female,31
+18,Marcus,Hale,Employed,Analyst,M018,12300,26/07/2025,Male,34
+19,Nyla,Bennett,Employed,Admin Assistant,M019,9800,2/8/2025,Female,28
+20,Adrian,Clarke,Unemployed,Unemployed,M020,3600,11/8/2025,Male,25
+21,Leona,Price,Self-employed,Caterer,M021,8200,27/08/2025,Female,40
+22,Daniel,Rhodes,Employed,Auditor,M022,16000,3/9/2025,Male,43
+23,Mira,Sullivan,Student,Student,M023,2900,10/9/2025,Female,20
+24,Owen,Parker,Employed,IT Officer,M024,12800,22/09/2025,Male,35
+25,Talia,Hayes,Self-employed,Salonist,M025,7000,1/10/2025,Female,30
+26,Victor,Bennett,Employed,Procurement,M026,11900,10/10/2025,Male,42
+27,Sienna,Walsh,Unemployed,Unemployed,M027,4300,19/10/2025,Female,23
+28,Ethan,Coleman,Employed,HR Officer,M028,9900,27/10/2025,Male,38
+29,Aria,Donovan,Self-employed,Vendor,M029,7800,5/11/2025,Female,34
+30,Lucas,Hart,Student,Student,M030,3100,12/11/2025,Male,18
+31,Elena ,Brooks,Employed,Finance Officer,M031,14200,18/11/2025,Female,36
+32,Nathan,Cole,Unemployed,Unemployed,M032,4100,26/11/2025,Male,27
+33,Maya,Sterling,Employed,Project Manager,M033,17000,3/12/2025,Female,45
+34,Juliet,Hales,Self-employed,Plumber,M034,8800,9/12/2025,Male,39
+35,Clara,Whitman,Employed,Consultant,M035,15500,14/12/2025,Female,41
+36,Isaac,Banut,Student,Student,M036,2800,20/12/2025,Male,22
+37,Luna,Caldwell,Unemployed,Unemployed,M037,3700,25/12/2025,Female,24
+38,Dominic,Parker,Self-employed,Photographer,M038,8400,28/12/2025,Male,33
+39,Nadia,Foster,Employed,Economist,M039,13000,29/12/2025,Female,38
+40,Calvin,Rudar,Employed,Insurance Agent,M040,12500,31/12/2025,Male,40

@@ -1,0 +1,17 @@
+LoanID,MemNo,LoanAmount,LoanStatus,LoanType,DateRequested,InterestRate,RepaymentPeriodMonths
+L001,M001,40000,Approved,Development,01/02/2025,12.5,24
+L002,M006,28000,Pending,Emergency,15/03/2025,14,12
+L003,M012,35000,Approved,Business,20/04/2025,13,18
+L004,M001,25000,Rejected,Emergency,12/05/2025,15.5,6
+L005,M017,18000,Approved,School Fees,10/06/2025,12,10
+L006,M022,60000,Approved,Development,04/07/2025,11,36
+L007,M005,22000,Pending,Medical,01/08/2025,14.5,12
+L008,M038,15000,Approved,Business,17/08/2025,13.5,9
+L009,M006,42000,Approved,Car Loan,03/09/2025,11.5,30
+L010,M019,30000,Rejected,Emergency,20/09/2025,15,6
+L011,M033,70000,Approved,Development,11/10/2025,10.5,48
+L012,M025,27000,Approved,School Fees,28/10/2025,13,18
+L013,M012,15000,Pending,Emergency,09/11/2025,14.5,6
+L014,M034,31000,Approved,Medical,22/11/2025,12,24
+L015,M040,26000,Approved,Business,05/12/2025,13,18
+L016,M006,10000,Pending,Emergency,20/12/2025,16,6
